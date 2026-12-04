@@ -310,6 +310,8 @@
 
 ## Python 
 
+- [gabrimatic/kokoro-mlx](https://github.com/gabrimatic/kokoro-mlx) - Kokoro-82M text-to-speech inference on Apple Silicon via MLX
+- [seanmacavaney/flash-retr](https://github.com/seanmacavaney/flash-retr) - Exact top-k retrieval on GPUs for sparse retrieval (BM25, SPLADE, etc).
 - [xlang-ai/BRIGHT](https://github.com/xlang-ai/BRIGHT) - [ICLR 2025] BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval
 - [ZhanGHanG9991/AutoRAGBench](https://github.com/ZhanGHanG9991/AutoRAGBench) - 
 - [hakari-bench/hakari-bench](https://github.com/hakari-bench/hakari-bench) - ⚖️ HAKARI-Bench is a lightweight IR benchmark that rebuilds retrieval tasks as small Nano-sets, making model selection, regression checks, quantization, truncation, and reranking comparisons practical
