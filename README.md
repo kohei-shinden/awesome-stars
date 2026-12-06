@@ -310,7 +310,8 @@
 
 ## Python 
 
-- [gabrimatic/kokoro-mlx](https://github.com/gabrimatic/kokoro-mlx) - Kokoro-82M text-to-speech inference on Apple Silicon via MLX
+- [hotchpotch/beko-translate](https://github.com/hotchpotch/beko-translate) - beko-translateは、Apple Silicon Mac向けのCLI翻訳ツールです。PDF見開き翻訳機能も同梱してあり原文・訳文を交互に表示できます。
+- [datarobot/syftr](https://github.com/datarobot/syftr) - syftr is an agent optimizer that helps you find the best agentic workflows for your budget.
 - [seanmacavaney/flash-retr](https://github.com/seanmacavaney/flash-retr) - Exact top-k retrieval on GPUs for sparse retrieval (BM25, SPLADE, etc).
 - [xlang-ai/BRIGHT](https://github.com/xlang-ai/BRIGHT) - [ICLR 2025] BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval
 - [ZhanGHanG9991/AutoRAGBench](https://github.com/ZhanGHanG9991/AutoRAGBench) - 
