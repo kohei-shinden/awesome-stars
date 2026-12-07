@@ -310,6 +310,7 @@
 
 ## Python 
 
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models i
 - [hotchpotch/beko-translate](https://github.com/hotchpotch/beko-translate) - beko-translateは、Apple Silicon Mac向けのCLI翻訳ツールです。PDF見開き翻訳機能も同梱してあり原文・訳文を交互に表示できます。
 - [datarobot/syftr](https://github.com/datarobot/syftr) - syftr is an agent optimizer that helps you find the best agentic workflows for your budget.
 - [seanmacavaney/flash-retr](https://github.com/seanmacavaney/flash-retr) - Exact top-k retrieval on GPUs for sparse retrieval (BM25, SPLADE, etc).
@@ -646,6 +647,7 @@
 
 ## Rust 
 
+- [openai/mcpfs](https://github.com/openai/mcpfs) - MCP Filesystem Tools
 - [shshemi/tabiew](https://github.com/shshemi/tabiew) - A lightweight TUI application to view and query tabular data files, such as CSV, TSV, and parquet.
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV) - AgentENV (AENV) is a distributed platform for running agent environments at scale.
 - [qdrant/qdrant](https://github.com/qdrant/qdrant) - Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/
