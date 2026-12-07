@@ -209,6 +209,7 @@
 
 ## ai-agents 
 
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models i
 - [datarobot/syftr](https://github.com/datarobot/syftr) - syftr is an agent optimizer that helps you find the best agentic workflows for your budget.
 - [PhiloLabs/fable51-worlds](https://github.com/PhiloLabs/fable51-worlds) - worlds via code, from fable 5.1
 - [kimtth/azure-openai-llm-notes](https://github.com/kimtth/azure-openai-llm-notes) - A curated collection of resources for 🌌 Azure OpenAI, 🦙 LLMs (+RAG, Agents). Monthly Updates.
@@ -347,6 +348,7 @@
 
 ## cli 
 
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models i
 - [iterative/cml](https://github.com/iterative/cml) - ♾️ CML - Continuous Machine Learning | CI/CD for ML
 - [instill-ai/instill-core](https://github.com/instill-ai/instill-core) - 🔮 Instill Core is a full-stack AI infrastructure tool for data, model and pipeline orchestration, designed to streamline every aspect of building versatile AI-first applications
 - [mosuka/wikipedia-jsonl](https://github.com/mosuka/wikipedia-jsonl) - wikipedia-jsonl is a CLI that converts Wikipedia dump XML to JSON Lines format.
@@ -1039,6 +1041,7 @@
 
 ## others 
 
+- [openai/mcpfs](https://github.com/openai/mcpfs) - MCP Filesystem Tools
 - [seanmacavaney/flash-retr](https://github.com/seanmacavaney/flash-retr) - Exact top-k retrieval on GPUs for sparse retrieval (BM25, SPLADE, etc).
 - [xlang-ai/BRIGHT](https://github.com/xlang-ai/BRIGHT) - [ICLR 2025] BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval
 - [DataScienceUIBK/LLM-Retrievers-Beyond-Relevance](https://github.com/DataScienceUIBK/LLM-Retrievers-Beyond-Relevance) - Official repository for "Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead", accepted at SIGIR 2026.
