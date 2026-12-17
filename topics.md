@@ -1307,7 +1307,6 @@
 - [EleutherAI/gpt-neo](https://github.com/EleutherAI/gpt-neo) - An implementation of model parallel GPT-2 and GPT-3-style models using the mesh-tensorflow library.
 - [The-Atticus-Project/cuad](https://github.com/The-Atticus-Project/cuad) - CUAD (NeurIPS 2021)
 - [kenkawakenkenke/sleeping_population](https://github.com/kenkawakenkenke/sleeping_population) - Script to estimate the % of the population of the world sleeping at any point in time
-- [wantedly/machine-learning-round-table](https://github.com/wantedly/machine-learning-round-table) - Gather around the table, and have a discussion to catch up the latest trend of machine learning 🤖
 - [mpkato/Statistical-Reform-in-IR](https://github.com/mpkato/Statistical-Reform-in-IR) - Statistical Reform in Information Retrieval? (Tetsuya Sakai, SIGIR Forum, 2014)
 - [MrMimic/data-scientist-roadmap](https://github.com/MrMimic/data-scientist-roadmap) - Toturials coming with the "data science roadmap" picture.
 - [terrier-org/pyterrier](https://github.com/terrier-org/pyterrier) - A Python framework for performing information retrieval experiments, building on http://terrier.org/
